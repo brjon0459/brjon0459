@@ -38,10 +38,6 @@
                     <a class="btn btn-primary btn-xl rounded-pill mt-5" href="#scroll">Full Report Here</a>
                 </div>
             </div>
-            <div class="bg-circle-1 bg-circle"></div>
-            <div class="bg-circle-2 bg-circle"></div>
-            <div class="bg-circle-3 bg-circle"></div>
-            <div class="bg-circle-4 bg-circle"></div>
         </header>
         <!-- Content section 1-->
         <section id="scroll">
@@ -54,7 +50,7 @@
                         <div class="p-5">
                             <h2 class="display-4">Homicide density</h2>
                             <p>
-Chicago's homicide burden is not spread evenly across the city, and this map was built to show exactly where it clusters. The first problem was that raw homicide counts favor large districts, so I used ArcGIS Pro to summarize the records by police district, join that summary to the district geometry through a relational data model, and create a new field for area. Dividing homicides by that calculated geometric value turned a simple count into homicides per square kilometer, which made districts genuinely comparable. The result shows the highest densities concentrated on the South and West Sides, with the downtown core and much of the far North Side comparatively light. Building the choropleth with a classified color ramp let me move from a table of numbers to a pattern I could actually read and defend.
+Chicago's homicide burden is not spread evenly across the city, and this map was built to show exactly where it clusters. The first problem was that raw homicide counts favor large districts, so I used ArcGIS Pro to summarize the records by police district, join that summary to the district geometry through a relational data model, and create a new field for area. Dividing homicides by that calculated geometric value turned a simple count into homicides per square kilometer, which made districts genuinely comparable. The result shows the highest densities concentrated on the South and West Sides, with the downtown core and much of the far North Side comparatively light. Building the choropleth with a classified color ramp let me move from a table of numbers to a pattern I could actually read and defend. To build this map, I used a relational data model to organize the homicide records, sorted and summarized them by police district, and joined that summary to the district geometry. I then created a new field and calculated both attribute and geometric values so I could divide homicides by district area, and symbolized the result as a classified choropleth.
 </p>
                         </div>
                     </div>
@@ -71,7 +67,7 @@ Chicago's homicide burden is not spread evenly across the city, and this map was
                     <div class="col-lg-6">
                         <div class="p-5">
                             <h2 class="display-4">Airbnb review density</h2>
-                            <p>This map asked a different question: where is rental activity most intense? Reviews are useful because they stand in for actual stays rather than listings that may sit empty, so I sorted and summarized review counts by police district and joined that table to the district layer. Creating a new field and calculating density from the district area gave me reviews per square kilometer, and choropleth symbology in ArcGIS made the concentration visible. The contrast with the homicide map is the story: Airbnb activity clusters downtown; in these districts, homicide density is lower. Reading the two maps side by side, with their layers aligned to the same boundaries, showed me that the same city can look completely different depending on which variable you privilege.</p>
+                            <p>This map asked a different question: where is rental activity most intense? Reviews are useful because they stand in for actual stays rather than listings that may sit empty, so I sorted and summarized review counts by police district and joined that table to the district layer. Creating a new field and calculating density from the district area gave me reviews per square kilometer, and choropleth symbology in ArcGIS made the concentration visible. The contrast with the homicide map is the story: Airbnb activity clusters downtown; in these districts, homicide density is lower. Reading the two maps side by side, with their layers aligned to the same boundaries, showed me that the same city can look completely different depending on which variable you privilege.For this map, I sorted and summarized review counts by police district and joined the resulting table to the district layer. I created a new field and calculated density from the district area, then applied choropleth symbology in ArcGIS to make the concentration visible, and compared the finished layer against the homicide map to read the two patterns together. </p>
                         </div>
                     </div>
                 </div>
@@ -87,7 +83,7 @@ Chicago's homicide burden is not spread evenly across the city, and this map was
                     <div class="col-lg-6 order-lg-1">
                         <div class="p-5">
                             <h2 class="display-4">Mean Airbnb price</h2>
-                            <p>Price is where the two earlier maps meet, so this map asked what a night in each district actually costs. I aggregated listing prices by district using summary statistics to calculate a mean, joined that result to the district geometry, and symbolized the output with a diverging color ramp so high and low values read at a glance. The pattern shows premium pricing concentrated in the central and lakefront districts, the same areas with the heaviest rental activity and the lowest homicide density. That alignment suggests a market geography that rewards proximity to amenity and safety while concentrating short-term rental pressure in a narrow set of neighborhoods. Calculating attribute values and mapping them alongside density and reviews let me move from describing a pattern to interpreting what it means for who gets to stay in the city, and where.</p>
+                            <p>Price is where the two earlier maps meet, so this map asked what a night in each district actually costs. I aggregated listing prices by district using summary statistics to calculate a mean, joined that result to the district geometry, and symbolized the output with a diverging color ramp so high and low values read at a glance. The pattern shows premium pricing concentrated in the central and lakefront districts, the same areas with the heaviest rental activity and the lowest homicide density. That alignment suggests a market geography that rewards proximity to amenity and safety while concentrating short-term rental pressure in a narrow set of neighborhoods. Calculating attribute values and mapping them alongside density and reviews let me move from describing a pattern to interpreting what it means for who gets to stay in the city, and where. Here I used summary statistics to calculate a mean listing price for each district, joined that result to the district geometry, and calculated the attribute values needed for the map. I symbolized the output with a diverging color ramp so high and low prices read at a glance, then interpreted it alongside the density and review layers to explain what the pattern means.</p>
                         </div>
                     </div>
                 </div>
@@ -95,7 +91,7 @@ Chicago's homicide burden is not spread evenly across the city, and this map was
         </section>
         <!-- Footer-->
         <footer class="py-5 bg-black">
-            <div class="container px-5"><p class="m-0 text-center text-white small">Copyright &copy; Your Website 2023</p></div>
+            <div class="container px-5"><p class="m-0 text-center text-white small">Copyright &copy; 2026 Briana Jones</p></div>
         </footer>
         <!-- Bootstrap core JS-->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
